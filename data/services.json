@@ -1,0 +1,50 @@
+[
+  {
+    "id": "SVC-INFRA",
+    "nom": "Infrastructure & Réseau",
+    "description": "Gestion des réseaux, serveurs, connectivité et VPN",
+    "responsable": "Rakoto Andriamalala",
+    "statut": "operationnel",
+    "sla_heures": 4
+  },
+  {
+    "id": "SVC-MAT",
+    "nom": "Support Matériel",
+    "description": "Maintenance des postes, imprimantes et périphériques",
+    "responsable": "Hery Ravelojaona",
+    "statut": "operationnel",
+    "sla_heures": 8
+  },
+  {
+    "id": "SVC-APP",
+    "nom": "Support Applicatif",
+    "description": "Support des logiciels métiers et applications internes",
+    "responsable": "Miora Rasoanaivo",
+    "statut": "operationnel",
+    "sla_heures": 6
+  },
+  {
+    "id": "SVC-ACCES",
+    "nom": "Comptes & Accès",
+    "description": "Gestion des comptes, mots de passe et droits d'accès",
+    "responsable": "Tiana Rabemananjara",
+    "statut": "operationnel",
+    "sla_heures": 2
+  },
+  {
+    "id": "SVC-SEC",
+    "nom": "Cybersécurité",
+    "description": "Traitement des incidents de sécurité et menaces",
+    "responsable": "Fenosoa Andriantsoa",
+    "statut": "operationnel",
+    "sla_heures": 1
+  },
+  {
+    "id": "SVC-N1",
+    "nom": "Support Niveau 1",
+    "description": "Triage initial et demandes non classables",
+    "responsable": "Nomena Razafindrakoto",
+    "statut": "operationnel",
+    "sla_heures": 12
+  }
+]

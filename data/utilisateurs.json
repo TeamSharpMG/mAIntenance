@@ -1,0 +1,322 @@
+[
+  {
+    "id": "U001",
+    "nom": "Andry Rakotomalala",
+    "service": "Comptabilité",
+    "email": "andry.rakotomalala@entreprise.mg",
+    "poste": "PC-CPT-014",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U002",
+    "nom": "Voahangy Rasoamanana",
+    "service": "Ressources Humaines",
+    "email": "voahangy.rasoamanana@entreprise.mg",
+    "poste": "PC-RH-003",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U003",
+    "nom": "Jean Rakotondrabe",
+    "service": "Direction Commerciale",
+    "email": "jean.rakotondrabe@entreprise.mg",
+    "poste": "LAPTOP-COM-021",
+    "statut_compte": "verrouille"
+  },
+  {
+    "id": "U004",
+    "nom": "Nirina Andriamampianina",
+    "service": "Production",
+    "email": "nirina.andriamampianina@entreprise.mg",
+    "poste": "PC-PROD-008",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U005",
+    "nom": "Fara Razafindrasoa",
+    "service": "Comptabilité",
+    "email": "fara.razafindrasoa@entreprise.mg",
+    "poste": "PC-CPT-002",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U006",
+    "nom": "Mamy Randrianasolo",
+    "service": "Informatique",
+    "email": "mamy.randrianasolo@entreprise.mg",
+    "poste": "LAPTOP-IT-005",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U007",
+    "nom": "Sitraka Rabarison",
+    "service": "Direction Commerciale",
+    "email": "sitraka.rabarison@entreprise.mg",
+    "poste": "LAPTOP-COM-011",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U008",
+    "nom": "Lova Ratsimbazafy",
+    "service": "Production",
+    "email": "lova.ratsimbazafy@entreprise.mg",
+    "poste": "PC-PROD-019",
+    "statut_compte": "suspendu"
+  },
+  {
+    "id": "U009",
+    "nom": "Hasina Ramanantsoa",
+    "service": "Ressources Humaines",
+    "email": "hasina.ramanantsoa@entreprise.mg",
+    "poste": "PC-RH-007",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U010",
+    "nom": "Tojo Andrianarivo",
+    "service": "Comptabilité",
+    "email": "tojo.andrianarivo@entreprise.mg",
+    "poste": "PC-CPT-009",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U011",
+    "nom": "Lova Rakotomalala",
+    "service": "Informatique",
+    "email": "lova.rakotomalala@entreprise.mg",
+    "poste": "LAPTOP-IT-006",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U012",
+    "nom": "Dina Rakotondrabe",
+    "service": "Direction Générale",
+    "email": "dina.rakotondrabe@entreprise.mg",
+    "poste": "LAPTOP-DG-001",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U013",
+    "nom": "Fenohasina Rakotoarisoa",
+    "service": "Direction Générale",
+    "email": "fenohasina.rakotoarisoa@entreprise.mg",
+    "poste": "LAPTOP-DG-002",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U014",
+    "nom": "Zafy Randriamampionona",
+    "service": "Informatique",
+    "email": "zafy.randriamampionona@entreprise.mg",
+    "poste": "LAPTOP-IT-007",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U015",
+    "nom": "Tojo Rabarison",
+    "service": "Marketing",
+    "email": "tojo.rabarison@entreprise.mg",
+    "poste": "LAPTOP-MKT-001",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U016",
+    "nom": "Baholy Rasolofoniaina",
+    "service": "Informatique",
+    "email": "baholy.rasolofoniaina@entreprise.mg",
+    "poste": "LAPTOP-IT-008",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U017",
+    "nom": "Mamy Ravaonirina",
+    "service": "Informatique",
+    "email": "mamy.ravaonirina@entreprise.mg",
+    "poste": "LAPTOP-IT-009",
+    "statut_compte": "suspendu"
+  },
+  {
+    "id": "U018",
+    "nom": "Jean Andrianjafy",
+    "service": "Production",
+    "email": "jean.andrianjafy@entreprise.mg",
+    "poste": "PC-PROD-020",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U019",
+    "nom": "Ravaka Ravelojaona",
+    "service": "Achats",
+    "email": "ravaka.ravelojaona@entreprise.mg",
+    "poste": "PC-ACH-001",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U020",
+    "nom": "Ravaka Razanadrakoto",
+    "service": "Achats",
+    "email": "ravaka.razanadrakoto@entreprise.mg",
+    "poste": "PC-ACH-002",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U021",
+    "nom": "Miora Randrianasolo",
+    "service": "Logistique",
+    "email": "miora.randrianasolo@entreprise.mg",
+    "poste": "PC-LOG-001",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U022",
+    "nom": "Toky Andriamahefa",
+    "service": "Comptabilité",
+    "email": "toky.andriamahefa@entreprise.mg",
+    "poste": "PC-CPT-015",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U023",
+    "nom": "Fara Rabarison",
+    "service": "Direction Générale",
+    "email": "fara.rabarison@entreprise.mg",
+    "poste": "LAPTOP-DG-003",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U024",
+    "nom": "Ndrina Razafindrasoa",
+    "service": "Informatique",
+    "email": "ndrina.razafindrasoa@entreprise.mg",
+    "poste": "LAPTOP-IT-010",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U025",
+    "nom": "Tsanta Razafindrakoto",
+    "service": "Direction Générale",
+    "email": "tsanta.razafindrakoto@entreprise.mg",
+    "poste": "LAPTOP-DG-004",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U026",
+    "nom": "Feno Rakotondrabe",
+    "service": "Comptabilité",
+    "email": "feno.rakotondrabe@entreprise.mg",
+    "poste": "PC-CPT-016",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U027",
+    "nom": "Manda Rakotondrabe",
+    "service": "Juridique",
+    "email": "manda.rakotondrabe@entreprise.mg",
+    "poste": "LAPTOP-JUR-001",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U028",
+    "nom": "Andry Andrianjafy",
+    "service": "Ressources Humaines",
+    "email": "andry.andrianjafy@entreprise.mg",
+    "poste": "PC-RH-008",
+    "statut_compte": "verrouille"
+  },
+  {
+    "id": "U029",
+    "nom": "Tanjona Randrianasolo",
+    "service": "Logistique",
+    "email": "tanjona.randrianasolo@entreprise.mg",
+    "poste": "PC-LOG-002",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U030",
+    "nom": "Fanja Rakotoarisoa",
+    "service": "Ressources Humaines",
+    "email": "fanja.rakotoarisoa@entreprise.mg",
+    "poste": "PC-RH-009",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U031",
+    "nom": "Tojo Andriantsoa",
+    "service": "Direction Commerciale",
+    "email": "tojo.andriantsoa@entreprise.mg",
+    "poste": "LAPTOP-COM-022",
+    "statut_compte": "verrouille"
+  },
+  {
+    "id": "U032",
+    "nom": "Lova Andriantsoa",
+    "service": "Informatique",
+    "email": "lova.andriantsoa@entreprise.mg",
+    "poste": "LAPTOP-IT-011",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U033",
+    "nom": "Mamy Rasamimanana",
+    "service": "Logistique",
+    "email": "mamy.rasamimanana@entreprise.mg",
+    "poste": "PC-LOG-003",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U034",
+    "nom": "Onja Ravaonirina",
+    "service": "Direction Commerciale",
+    "email": "onja.ravaonirina@entreprise.mg",
+    "poste": "LAPTOP-COM-023",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U035",
+    "nom": "Rivo Razanadrakoto",
+    "service": "Informatique",
+    "email": "rivo.razanadrakoto@entreprise.mg",
+    "poste": "LAPTOP-IT-012",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U036",
+    "nom": "Lova Rakotondrabe",
+    "service": "Marketing",
+    "email": "lova.rakotondrabe@entreprise.mg",
+    "poste": "LAPTOP-MKT-002",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U037",
+    "nom": "Nirina Ratsimbazafy",
+    "service": "Ressources Humaines",
+    "email": "nirina.ratsimbazafy@entreprise.mg",
+    "poste": "PC-RH-010",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U038",
+    "nom": "Ravaka Andrianjafy",
+    "service": "Logistique",
+    "email": "ravaka.andrianjafy@entreprise.mg",
+    "poste": "PC-LOG-004",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U039",
+    "nom": "Njara Andriamalala",
+    "service": "Production",
+    "email": "njara.andriamalala@entreprise.mg",
+    "poste": "PC-PROD-021",
+    "statut_compte": "actif"
+  },
+  {
+    "id": "U040",
+    "nom": "Tanjona Andriantsoa",
+    "service": "Juridique",
+    "email": "tanjona.andriantsoa@entreprise.mg",
+    "poste": "LAPTOP-JUR-002",
+    "statut_compte": "actif"
+  }
+]

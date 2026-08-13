@@ -1,0 +1,82 @@
+[
+  {
+    "id": "INC-2026-014",
+    "titre": "Panne réseau générale bâtiment B",
+    "categorie": "reseau_connectivite",
+    "service_affecte": "SVC-INFRA",
+    "statut": "en_cours",
+    "date_ouverture": "2026-08-13T07:45:00",
+    "impact": "Perte de connexion pour tous les postes du bâtiment B (Comptabilité, RH)",
+    "description": "Coupure de la liaison fibre principale. Équipe réseau mobilisée, ETA résolution 2h."
+  },
+  {
+    "id": "INC-2026-015",
+    "titre": "Campagne de phishing en cours",
+    "categorie": "cybersecurite",
+    "service_affecte": "SVC-SEC",
+    "statut": "en_cours",
+    "date_ouverture": "2026-08-12T16:20:00",
+    "impact": "Plusieurs utilisateurs ont reçu un courriel frauduleux imitant la DSI",
+    "description": "Courriels avec pièce jointe 'facture_impayee.zip' envoyés à plusieurs services. Ne pas ouvrir, signaler à SVC-SEC."
+  },
+  {
+    "id": "INC-2026-016",
+    "titre": "Lenteur serveur de fichiers partagés",
+    "categorie": "reseau_connectivite",
+    "service_affecte": "SVC-INFRA",
+    "statut": "surveille",
+    "date_ouverture": "2026-08-13T09:10:00",
+    "impact": "Accès lent aux dossiers partagés pour le service Production",
+    "description": "Charge CPU élevée sur SRV-FILE-01, investigation en cours."
+  },
+  {
+    "id": "INC-2026-017",
+    "titre": "Panne du serveur applicatif de facturation",
+    "categorie": "logiciels_applications",
+    "service_affecte": "SVC-APP",
+    "statut": "en_cours",
+    "date_ouverture": "2026-08-13T08:30:00",
+    "impact": "L'application de facturation est inaccessible pour tout le service Comptabilité",
+    "description": "Service applicatif SRV-APP-01 en échec de démarrage après la mise à jour nocturne. Rollback en cours."
+  },
+  {
+    "id": "INC-2026-018",
+    "titre": "Imprimante principale RH hors service",
+    "categorie": "imprimantes_peripheriques",
+    "service_affecte": "SVC-MAT",
+    "statut": "en_cours",
+    "date_ouverture": "2026-08-12T14:00:00",
+    "impact": "Impossible d'imprimer les documents RH depuis hier après-midi",
+    "description": "IMP-RH-01 affiche une erreur matérielle. Pièce de rechange commandée, ETA 24h."
+  },
+  {
+    "id": "INC-2026-019",
+    "titre": "Verrouillages de comptes en série suite à une erreur SSO",
+    "categorie": "comptes_authentification",
+    "service_affecte": "SVC-ACCES",
+    "statut": "en_cours",
+    "date_ouverture": "2026-08-13T09:00:00",
+    "impact": "Plusieurs utilisateurs sont verrouillés après un dysfonctionnement du service d'authentification unique",
+    "description": "Le service SSO a rejeté des tentatives de connexion légitimes comme suspectes. Correctif en cours de déploiement."
+  },
+  {
+    "id": "INC-2026-020",
+    "titre": "Maintenance planifiée des postes du service Production",
+    "categorie": "materiel_informatique",
+    "service_affecte": "SVC-MAT",
+    "statut": "planifie",
+    "date_ouverture": "2026-08-14T20:00:00",
+    "impact": "Postes du service Production indisponibles de 20h à 23h",
+    "description": "Mise à jour matérielle planifiée en dehors des heures de production."
+  },
+  {
+    "id": "INC-2026-021",
+    "titre": "Afflux de demandes d'accès VPN pour télétravail",
+    "categorie": "droits_acces",
+    "service_affecte": "SVC-ACCES",
+    "statut": "surveille",
+    "date_ouverture": "2026-08-13T07:00:00",
+    "impact": "Délai de traitement allongé pour les nouvelles demandes d'accès VPN",
+    "description": "Volume de demandes supérieur à la normale suite à une annonce de télétravail exceptionnel."
+  }
+]

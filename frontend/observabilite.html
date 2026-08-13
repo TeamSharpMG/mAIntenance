@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Observabilité — mAIntenance &amp; Assistance</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-brand"><svg class="icone icone-titre" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg> <span>mAIntenance &amp; Assistance</span></div>
+      <nav class="topbar-nav">
+        <a href="/"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-4 4v-4H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/></svg> Assistant</a>
+        <a href="/tickets"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8z"/><line x1="12" y1="7" x2="12" y2="10"/><line x1="12" y1="14" x2="12" y2="17"/></svg> Tickets</a>
+        <a href="/observabilite" class="active"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="3.4" height="10" fill="currentColor" stroke="none"/><rect x="10.3" y="4" width="3.4" height="16" fill="currentColor" stroke="none"/><rect x="16.6" y="13" width="3.4" height="7" fill="currentColor" stroke="none"/></svg> Observabilité</a>
+      </nav>
+    </header>
+
+    <div class="page">
+      <h1><svg class="icone icone-titre" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="3.4" height="10" fill="currentColor" stroke="none"/><rect x="10.3" y="4" width="3.4" height="16" fill="currentColor" stroke="none"/><rect x="16.6" y="13" width="3.4" height="7" fill="currentColor" stroke="none"/></svg> Observabilité</h1>
+
+      <div id="metriques" class="metriques"></div>
+
+      <h2>Latence moyenne par étape</h2>
+      <div id="barres-latence" class="barres-latence"></div>
+
+      <h2>Journal détaillé (les 200 dernières entrées)</h2>
+      <div class="table-wrap">
+        <table id="table-traces" class="table">
+          <thead><tr><th>Trace</th><th>Horodatage</th><th>Étape</th><th>Latence (ms)</th><th>Erreur</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <h2>Inspecter une trace complète</h2>
+      <select id="select-trace" class="champ-select"></select>
+      <div id="detail-trace" class="carte"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+  <script src="/static/observabilite.js"></script>
+</body>
+</html>

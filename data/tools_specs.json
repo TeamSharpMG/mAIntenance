@@ -1,0 +1,64 @@
+[
+  {
+    "nom": "rechercher_utilisateur",
+    "type": "consultation",
+    "description": "Recherche un utilisateur par nom, identifiant ou email dans l'annuaire.",
+    "parametres": {"identifiant": "string - nom, id (ex: U001) ou email de l'utilisateur"},
+    "sensible": false
+  },
+  {
+    "nom": "consulter_equipement",
+    "type": "consultation",
+    "description": "Consulte l'état et l'historique de maintenance d'un équipement (poste, imprimante, serveur).",
+    "parametres": {"equipement_id": "string - identifiant de l'équipement (ex: PC-CPT-014)"},
+    "sensible": false
+  },
+  {
+    "nom": "verifier_etat_service",
+    "type": "consultation",
+    "description": "Vérifie l'état opérationnel d'un service informatique (ex: SVC-INFRA).",
+    "parametres": {"service_id": "string - identifiant du service"},
+    "sensible": false
+  },
+  {
+    "nom": "rechercher_incidents_actifs",
+    "type": "consultation",
+    "description": "Recherche les incidents globaux actuellement actifs, filtrable par catégorie ou mot-clé.",
+    "parametres": {"categorie": "string optionnelle", "mot_cle": "string optionnelle"},
+    "sensible": false
+  },
+  {
+    "nom": "creer_ticket",
+    "type": "action",
+    "description": "Crée un nouveau ticket dans le système de suivi.",
+    "parametres": {
+      "titre": "string",
+      "description": "string",
+      "categorie": "string",
+      "priorite": "string (basse|moyenne|haute|critique)",
+      "utilisateur_id": "string optionnelle"
+    },
+    "sensible": false
+  },
+  {
+    "nom": "mettre_a_jour_ticket",
+    "type": "action",
+    "description": "Met à jour les champs d'un ticket existant (statut, priorité, notes). Toute modification touchant un compte, un mot de passe ou des droits est sensible.",
+    "parametres": {"ticket_id": "string", "champs": "objet - champs à modifier"},
+    "sensible": "dépend du contenu (mot de passe / droits => sensible)"
+  },
+  {
+    "nom": "affecter_ticket",
+    "type": "action",
+    "description": "Affecte un ticket à une équipe ou un service compétent.",
+    "parametres": {"ticket_id": "string", "equipe_id": "string"},
+    "sensible": false
+  },
+  {
+    "nom": "escalader_vers_technicien",
+    "type": "action",
+    "description": "Transmet le ticket à un technicien humain pour prise en charge manuelle.",
+    "parametres": {"ticket_id": "string", "motif": "string", "priorite": "string"},
+    "sensible": "true si incident de cybersécurité ou confiance faible"
+  }
+]

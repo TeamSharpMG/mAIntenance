@@ -1,0 +1,410 @@
+[
+  {
+    "id": "PC-CPT-014",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 7010",
+    "utilisateur_id": "U001",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-05-12"
+  },
+  {
+    "id": "PC-RH-003",
+    "type": "poste_fixe",
+    "modele": "HP EliteDesk 800",
+    "utilisateur_id": "U002",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-03-02"
+  },
+  {
+    "id": "LAPTOP-COM-021",
+    "type": "portable",
+    "modele": "Lenovo ThinkPad T14",
+    "utilisateur_id": "U003",
+    "etat": "en_panne",
+    "derniere_maintenance": "2025-11-20"
+  },
+  {
+    "id": "PC-PROD-008",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 7010",
+    "utilisateur_id": "U004",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-01-15"
+  },
+  {
+    "id": "PC-CPT-002",
+    "type": "poste_fixe",
+    "modele": "HP EliteDesk 800",
+    "utilisateur_id": "U005",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-04-08"
+  },
+  {
+    "id": "LAPTOP-IT-005",
+    "type": "portable",
+    "modele": "Dell Latitude 5420",
+    "utilisateur_id": "U006",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-06-01"
+  },
+  {
+    "id": "LAPTOP-COM-011",
+    "type": "portable",
+    "modele": "Lenovo ThinkPad T14",
+    "utilisateur_id": "U007",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-02-18"
+  },
+  {
+    "id": "PC-PROD-019",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 7010",
+    "utilisateur_id": "U008",
+    "etat": "maintenance_planifiee",
+    "derniere_maintenance": "2026-07-30"
+  },
+  {
+    "id": "PC-RH-007",
+    "type": "poste_fixe",
+    "modele": "HP EliteDesk 800",
+    "utilisateur_id": "U009",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-05-22"
+  },
+  {
+    "id": "PC-CPT-009",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 7010",
+    "utilisateur_id": "U010",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-03-29"
+  },
+  {
+    "id": "IMP-CPT-01",
+    "type": "imprimante",
+    "modele": "HP LaserJet M428",
+    "utilisateur_id": null,
+    "etat": "en_panne",
+    "derniere_maintenance": "2026-06-10"
+  },
+  {
+    "id": "SRV-FILE-01",
+    "type": "serveur",
+    "modele": "Dell PowerEdge R740",
+    "utilisateur_id": null,
+    "etat": "en_service",
+    "derniere_maintenance": "2026-07-01"
+  },
+  {
+    "id": "LAPTOP-IT-006",
+    "type": "portable",
+    "modele": "Dell Latitude 5420",
+    "utilisateur_id": "U011",
+    "etat": "en_service",
+    "derniere_maintenance": "2025-12-04"
+  },
+  {
+    "id": "LAPTOP-DG-001",
+    "type": "portable",
+    "modele": "Lenovo ThinkPad T14",
+    "utilisateur_id": "U012",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-02-07"
+  },
+  {
+    "id": "LAPTOP-DG-002",
+    "type": "portable",
+    "modele": "Dell Latitude 5420",
+    "utilisateur_id": "U013",
+    "etat": "maintenance_planifiee",
+    "derniere_maintenance": "2026-07-08"
+  },
+  {
+    "id": "LAPTOP-IT-007",
+    "type": "portable",
+    "modele": "Dell Latitude 5420",
+    "utilisateur_id": "U014",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-06-09"
+  },
+  {
+    "id": "LAPTOP-MKT-001",
+    "type": "portable",
+    "modele": "Lenovo ThinkPad T14",
+    "utilisateur_id": "U015",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-02-12"
+  },
+  {
+    "id": "LAPTOP-IT-008",
+    "type": "portable",
+    "modele": "Dell Precision 3560",
+    "utilisateur_id": "U016",
+    "etat": "maintenance_planifiee",
+    "derniere_maintenance": "2026-02-13"
+  },
+  {
+    "id": "LAPTOP-IT-009",
+    "type": "portable",
+    "modele": "HP ProBook 450",
+    "utilisateur_id": "U017",
+    "etat": "en_service",
+    "derniere_maintenance": "2025-12-03"
+  },
+  {
+    "id": "PC-PROD-020",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 7010",
+    "utilisateur_id": "U018",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-02-13"
+  },
+  {
+    "id": "PC-ACH-001",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 7010",
+    "utilisateur_id": "U019",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-06-07"
+  },
+  {
+    "id": "PC-ACH-002",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 5090",
+    "utilisateur_id": "U020",
+    "etat": "en_service",
+    "derniere_maintenance": "2025-09-24"
+  },
+  {
+    "id": "PC-LOG-001",
+    "type": "poste_fixe",
+    "modele": "HP EliteDesk 800",
+    "utilisateur_id": "U021",
+    "etat": "maintenance_planifiee",
+    "derniere_maintenance": "2026-04-22"
+  },
+  {
+    "id": "PC-CPT-015",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 7010",
+    "utilisateur_id": "U022",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-07-09"
+  },
+  {
+    "id": "LAPTOP-DG-003",
+    "type": "portable",
+    "modele": "Dell Latitude 5420",
+    "utilisateur_id": "U023",
+    "etat": "en_panne",
+    "derniere_maintenance": "2026-07-21"
+  },
+  {
+    "id": "LAPTOP-IT-010",
+    "type": "portable",
+    "modele": "Dell Latitude 5420",
+    "utilisateur_id": "U024",
+    "etat": "maintenance_planifiee",
+    "derniere_maintenance": "2025-09-09"
+  },
+  {
+    "id": "LAPTOP-DG-004",
+    "type": "portable",
+    "modele": "HP ProBook 450",
+    "utilisateur_id": "U025",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-03-17"
+  },
+  {
+    "id": "PC-CPT-016",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 7010",
+    "utilisateur_id": "U026",
+    "etat": "en_service",
+    "derniere_maintenance": "2025-11-14"
+  },
+  {
+    "id": "LAPTOP-JUR-001",
+    "type": "portable",
+    "modele": "Dell Precision 3560",
+    "utilisateur_id": "U027",
+    "etat": "maintenance_planifiee",
+    "derniere_maintenance": "2026-05-18"
+  },
+  {
+    "id": "PC-RH-008",
+    "type": "poste_fixe",
+    "modele": "HP EliteDesk 800",
+    "utilisateur_id": "U028",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-02-10"
+  },
+  {
+    "id": "PC-LOG-002",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 5090",
+    "utilisateur_id": "U029",
+    "etat": "en_service",
+    "derniere_maintenance": "2025-09-25"
+  },
+  {
+    "id": "PC-RH-009",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 5090",
+    "utilisateur_id": "U030",
+    "etat": "maintenance_planifiee",
+    "derniere_maintenance": "2025-10-07"
+  },
+  {
+    "id": "LAPTOP-COM-022",
+    "type": "portable",
+    "modele": "Lenovo ThinkPad T14",
+    "utilisateur_id": "U031",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-08-01"
+  },
+  {
+    "id": "LAPTOP-IT-011",
+    "type": "portable",
+    "modele": "Lenovo ThinkPad T14",
+    "utilisateur_id": "U032",
+    "etat": "en_service",
+    "derniere_maintenance": "2025-10-03"
+  },
+  {
+    "id": "PC-LOG-003",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 5090",
+    "utilisateur_id": "U033",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-03-22"
+  },
+  {
+    "id": "LAPTOP-COM-023",
+    "type": "portable",
+    "modele": "Dell Precision 3560",
+    "utilisateur_id": "U034",
+    "etat": "en_service",
+    "derniere_maintenance": "2025-09-25"
+  },
+  {
+    "id": "LAPTOP-IT-012",
+    "type": "portable",
+    "modele": "HP ProBook 450",
+    "utilisateur_id": "U035",
+    "etat": "en_panne",
+    "derniere_maintenance": "2025-09-15"
+  },
+  {
+    "id": "LAPTOP-MKT-002",
+    "type": "portable",
+    "modele": "Dell Latitude 5420",
+    "utilisateur_id": "U036",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-01-03"
+  },
+  {
+    "id": "PC-RH-010",
+    "type": "poste_fixe",
+    "modele": "HP EliteDesk 800",
+    "utilisateur_id": "U037",
+    "etat": "en_service",
+    "derniere_maintenance": "2025-09-08"
+  },
+  {
+    "id": "PC-LOG-004",
+    "type": "poste_fixe",
+    "modele": "Dell OptiPlex 5090",
+    "utilisateur_id": "U038",
+    "etat": "en_service",
+    "derniere_maintenance": "2025-12-19"
+  },
+  {
+    "id": "PC-PROD-021",
+    "type": "poste_fixe",
+    "modele": "HP EliteDesk 800",
+    "utilisateur_id": "U039",
+    "etat": "en_service",
+    "derniere_maintenance": "2026-02-04"
+  },
+  {
+    "id": "LAPTOP-JUR-002",
+    "type": "portable",
+    "modele": "Dell Precision 3560",
+    "utilisateur_id": "U040",
+    "etat": "en_service",
+    "derniere_maintenance": "2025-11-21"
+  },
+  {
+    "id": "IMP-RH-01",
+    "type": "imprimante",
+    "modele": "HP LaserJet M428",
+    "utilisateur_id": null,
+    "etat": "en_service",
+    "derniere_maintenance": "2025-11-04"
+  },
+  {
+    "id": "IMP-COM-01",
+    "type": "imprimante",
+    "modele": "Canon imageRUNNER 2530i",
+    "utilisateur_id": null,
+    "etat": "en_service",
+    "derniere_maintenance": "2026-01-13"
+  },
+  {
+    "id": "IMP-PROD-01",
+    "type": "imprimante",
+    "modele": "HP LaserJet M428",
+    "utilisateur_id": null,
+    "etat": "en_panne",
+    "derniere_maintenance": "2025-12-11"
+  },
+  {
+    "id": "IMP-DG-01",
+    "type": "imprimante",
+    "modele": "Canon imageRUNNER 2530i",
+    "utilisateur_id": null,
+    "etat": "en_service",
+    "derniere_maintenance": "2026-02-08"
+  },
+  {
+    "id": "SRV-APP-01",
+    "type": "serveur",
+    "modele": "Dell PowerEdge R750",
+    "utilisateur_id": null,
+    "etat": "en_service",
+    "derniere_maintenance": "2026-04-07"
+  },
+  {
+    "id": "SRV-MAIL-01",
+    "type": "serveur",
+    "modele": "Dell PowerEdge R650",
+    "utilisateur_id": null,
+    "etat": "en_service",
+    "derniere_maintenance": "2025-09-15"
+  },
+  {
+    "id": "SRV-BACKUP-01",
+    "type": "serveur",
+    "modele": "Dell PowerEdge R550",
+    "utilisateur_id": null,
+    "etat": "en_service",
+    "derniere_maintenance": "2026-03-14"
+  },
+  {
+    "id": "SRV-DB-01",
+    "type": "serveur",
+    "modele": "HPE ProLiant DL380",
+    "utilisateur_id": null,
+    "etat": "maintenance_planifiee",
+    "derniere_maintenance": "2026-03-09"
+  },
+  {
+    "id": "TAB-DG-01",
+    "type": "tablette",
+    "modele": "iPad Pro 12.9",
+    "utilisateur_id": null,
+    "etat": "en_service",
+    "derniere_maintenance": "2026-08-08"
+  }
+]

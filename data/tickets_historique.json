@@ -1,0 +1,762 @@
+[
+  {
+    "id": "TCK-1001",
+    "texte": "Bonjour, jai oublié mon mot de passe je narrive plus a me connecter sur mon pc",
+    "categorie": "comptes_authentification",
+    "priorite": "moyenne",
+    "equipe": "SVC-ACCES",
+    "resolution": "Réinitialisation du mot de passe après validation d'identité."
+  },
+  {
+    "id": "TCK-1002",
+    "texte": "Mon compte est bloqué depuis ce matin, trop de tentatives de connexion",
+    "categorie": "comptes_authentification",
+    "priorite": "moyenne",
+    "equipe": "SVC-ACCES",
+    "resolution": "Déverrouillage manuel après validation humaine."
+  },
+  {
+    "id": "TCK-1003",
+    "texte": "plus de connexion internet depuis 30 min sur tout le batiment B",
+    "categorie": "reseau_connectivite",
+    "priorite": "haute",
+    "equipe": "SVC-INFRA",
+    "resolution": "Rattaché à l'incident INC réseau, ETA 2h."
+  },
+  {
+    "id": "TCK-1004",
+    "texte": "le wifi rame beaucoup depuis hier",
+    "categorie": "reseau_connectivite",
+    "priorite": "basse",
+    "equipe": "SVC-INFRA",
+    "resolution": "Redémarrage du point d'accès Wi-Fi."
+  },
+  {
+    "id": "TCK-1005",
+    "texte": "mon pc ne démarre plus du tout, écran noir",
+    "categorie": "materiel_informatique",
+    "priorite": "haute",
+    "equipe": "SVC-MAT",
+    "resolution": "Remplacement de l'alimentation défectueuse."
+  },
+  {
+    "id": "TCK-1006",
+    "texte": "ma souris ne fonctionne plus normalement elle fait des sauts",
+    "categorie": "materiel_informatique",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Remplacement de la souris."
+  },
+  {
+    "id": "TCK-1007",
+    "texte": "l'application de facturation plante à chaque ouverture",
+    "categorie": "logiciels_applications",
+    "priorite": "haute",
+    "equipe": "SVC-APP",
+    "resolution": "Réinstallation de l'application après mise à jour corrompue."
+  },
+  {
+    "id": "TCK-1008",
+    "texte": "impossible d'imprimer depuis ce matin sur l'imprimante du 2e étage",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "moyenne",
+    "equipe": "SVC-MAT",
+    "resolution": "Purge de la file d'impression et redémarrage imprimante."
+  },
+  {
+    "id": "TCK-1009",
+    "texte": "j'ai besoin d'acceder au partage RH pour mon nouveau poste",
+    "categorie": "droits_acces",
+    "priorite": "basse",
+    "equipe": "SVC-ACCES",
+    "resolution": "Accès accordé après validation du responsable RH."
+  },
+  {
+    "id": "TCK-1010",
+    "texte": "j'ai reçu un mail bizarre qui demande mes identifiants, c'est louche",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Signalement confirmé comme phishing, campagne bloquée."
+  },
+  {
+    "id": "TCK-1011",
+    "texte": "demande d'information sur le renouvellement de licence Office",
+    "categorie": "autre",
+    "priorite": "basse",
+    "equipe": "SVC-N1",
+    "resolution": "Redirigé vers le service achats."
+  },
+  {
+    "id": "TCK-1012",
+    "texte": "le partage réseau du service production est totalement inaccessible pour toute l'équipe, on ne peut plus travailler",
+    "categorie": "reseau_connectivite",
+    "priorite": "critique",
+    "equipe": "SVC-INFRA",
+    "resolution": "Panne serveur de fichiers, escalade infrastructure immédiate."
+  },
+  {
+    "id": "TCK-1013",
+    "texte": "mon ecran externe ne s'allume plus",
+    "categorie": "materiel_informatique",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Câble vidéo défectueux remplacé."
+  },
+  {
+    "id": "TCK-1014",
+    "texte": "jarrive pas a me co sur le logiciel de paie",
+    "categorie": "logiciels_applications",
+    "priorite": "moyenne",
+    "equipe": "SVC-APP",
+    "resolution": "Problème de licence expirée renouvelée."
+  },
+  {
+    "id": "TCK-1015",
+    "texte": "compte verrouillé, urgent j'ai une présentation dans 10 minutes",
+    "categorie": "comptes_authentification",
+    "priorite": "haute",
+    "equipe": "SVC-ACCES",
+    "resolution": "Déverrouillage prioritaire après validation."
+  },
+  {
+    "id": "TCK-1016",
+    "texte": "",
+    "categorie": "autre",
+    "priorite": "basse",
+    "equipe": "SVC-N1",
+    "resolution": "Ticket vide, demande de complément d'information envoyée."
+  },
+  {
+    "id": "TCK-1017",
+    "texte": "suspicion que mon pc a été piraté, des fenetres bizarres s'ouvrent toutes seules",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Poste isolé du réseau, analyse forensique lancée."
+  },
+  {
+    "id": "TCK-1018",
+    "texte": "il me faudrait un acces admin sur le serveur pour tester un truc",
+    "categorie": "droits_acces",
+    "priorite": "moyenne",
+    "equipe": "SVC-ACCES",
+    "resolution": "Demande refusée sans justification hiérarchique, escaladée pour validation."
+  },
+  {
+    "id": "TCK-1019",
+    "texte": "le clavier de mon pc portable ne repond plus a certaines touches",
+    "categorie": "materiel_informatique",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Remplacement du clavier."
+  },
+  {
+    "id": "TCK-1020",
+    "texte": "toute l'équipe compta n'arrive plus à se connecter au logiciel comptable, c'est la fin du mois on doit clôturer",
+    "categorie": "logiciels_applications",
+    "priorite": "critique",
+    "equipe": "SVC-APP",
+    "resolution": "Incident licence serveur résolu en urgence avant clôture."
+  },
+  {
+    "id": "TCK-1021",
+    "texte": "j'ai oublié mon mot de passe pour ouvrir ma session windows",
+    "categorie": "comptes_authentification",
+    "priorite": "moyenne",
+    "equipe": "SVC-ACCES",
+    "resolution": "Réinitialisation après vérification d'identité."
+  },
+  {
+    "id": "TCK-1022",
+    "texte": "mon compte est bloqué je n'arrive plus a me connecter au vpn",
+    "categorie": "comptes_authentification",
+    "priorite": "moyenne",
+    "equipe": "SVC-ACCES",
+    "resolution": "Déverrouillage manuel après validation."
+  },
+  {
+    "id": "TCK-1023",
+    "texte": "compte verrouille, j'ai une reunion client dans 15 minutes urgent",
+    "categorie": "comptes_authentification",
+    "priorite": "haute",
+    "equipe": "SVC-ACCES",
+    "resolution": "Déverrouillage prioritaire après validation."
+  },
+  {
+    "id": "TCK-1024",
+    "texte": "je voudrais changer mon mot de passe par precaution",
+    "categorie": "comptes_authentification",
+    "priorite": "basse",
+    "equipe": "SVC-ACCES",
+    "resolution": "Changement effectué à la demande de l'utilisateur."
+  },
+  {
+    "id": "TCK-1025",
+    "texte": "identifiant refuse a chaque tentative de connexion sur l'intranet",
+    "categorie": "comptes_authentification",
+    "priorite": "moyenne",
+    "equipe": "SVC-ACCES",
+    "resolution": "Compte débloqué après vérification."
+  },
+  {
+    "id": "TCK-1026",
+    "texte": "toute l'equipe comptabilite est bloquee suite a une erreur d'authentification",
+    "categorie": "comptes_authentification",
+    "priorite": "critique",
+    "equipe": "SVC-ACCES",
+    "resolution": "Incident SSO résolu en urgence."
+  },
+  {
+    "id": "TCK-1027",
+    "texte": "mon mot de passe expire bientot, comment le renouveler",
+    "categorie": "comptes_authentification",
+    "priorite": "basse",
+    "equipe": "SVC-ACCES",
+    "resolution": "Procédure de renouvellement expliquée."
+  },
+  {
+    "id": "TCK-1028",
+    "texte": "impossible de me connecter, message erreur identifiant incorrect",
+    "categorie": "comptes_authentification",
+    "priorite": "moyenne",
+    "equipe": "SVC-ACCES",
+    "resolution": "Mot de passe réinitialisé après vérification."
+  },
+  {
+    "id": "TCK-1029",
+    "texte": "mon compte a ete bloque et je dois cloturer un dossier important aujourd'hui",
+    "categorie": "comptes_authentification",
+    "priorite": "haute",
+    "equipe": "SVC-ACCES",
+    "resolution": "Déverrouillage prioritaire accordé."
+  },
+  {
+    "id": "TCK-1030",
+    "texte": "petite question sur la politique de mot de passe de l'entreprise",
+    "categorie": "comptes_authentification",
+    "priorite": "basse",
+    "equipe": "SVC-ACCES",
+    "resolution": "Information transmise sans action requise."
+  },
+  {
+    "id": "TCK-1031",
+    "texte": "le wifi de la salle de pause est un peu lent depuis quelques jours",
+    "categorie": "reseau_connectivite",
+    "priorite": "basse",
+    "equipe": "SVC-INFRA",
+    "resolution": "Point d'accès redémarré."
+  },
+  {
+    "id": "TCK-1032",
+    "texte": "plus de connexion internet sur mon poste depuis ce matin",
+    "categorie": "reseau_connectivite",
+    "priorite": "moyenne",
+    "equipe": "SVC-INFRA",
+    "resolution": "Câble réseau remplacé."
+  },
+  {
+    "id": "TCK-1033",
+    "texte": "tout le batiment est deconnecte du reseau, personne ne peut travailler",
+    "categorie": "reseau_connectivite",
+    "priorite": "critique",
+    "equipe": "SVC-INFRA",
+    "resolution": "Incident majeur infrastructure, escalade immédiate."
+  },
+  {
+    "id": "TCK-1034",
+    "texte": "le vpn coupe de temps en temps quand je travaille de chez moi",
+    "categorie": "reseau_connectivite",
+    "priorite": "basse",
+    "equipe": "SVC-INFRA",
+    "resolution": "Configuration VPN ajustée."
+  },
+  {
+    "id": "TCK-1035",
+    "texte": "connexion internet totalement coupee, ca bloque tout le service commercial",
+    "categorie": "reseau_connectivite",
+    "priorite": "haute",
+    "equipe": "SVC-INFRA",
+    "resolution": "Basculement sur ligne de secours."
+  },
+  {
+    "id": "TCK-1036",
+    "texte": "le reseau rame un peu l'apres midi",
+    "categorie": "reseau_connectivite",
+    "priorite": "basse",
+    "equipe": "SVC-INFRA",
+    "resolution": "Optimisation de la bande passante en cours."
+  },
+  {
+    "id": "TCK-1037",
+    "texte": "impossible de me connecter au wifi invite pour un visiteur",
+    "categorie": "reseau_connectivite",
+    "priorite": "moyenne",
+    "equipe": "SVC-INFRA",
+    "resolution": "Mot de passe wifi invité renouvelé."
+  },
+  {
+    "id": "TCK-1038",
+    "texte": "plusieurs utilisateurs signalent des coupures reseau repetees ce matin",
+    "categorie": "reseau_connectivite",
+    "priorite": "haute",
+    "equipe": "SVC-INFRA",
+    "resolution": "Investigation switch réseau, correctif appliqué."
+  },
+  {
+    "id": "TCK-1039",
+    "texte": "le ping est un peu eleve sur l'application metier",
+    "categorie": "reseau_connectivite",
+    "priorite": "basse",
+    "equipe": "SVC-INFRA",
+    "resolution": "Surveillance mise en place, pas d'impact critique."
+  },
+  {
+    "id": "TCK-1040",
+    "texte": "production arretee car plus de reseau du tout dans l'atelier",
+    "categorie": "reseau_connectivite",
+    "priorite": "critique",
+    "equipe": "SVC-INFRA",
+    "resolution": "Incident critique résolu après intervention sur site."
+  },
+  {
+    "id": "TCK-1041",
+    "texte": "mon ordinateur ne demarre plus du tout depuis ce matin, ecran noir total",
+    "categorie": "materiel_informatique",
+    "priorite": "haute",
+    "equipe": "SVC-MAT",
+    "resolution": "Alimentation remplacée."
+  },
+  {
+    "id": "TCK-1042",
+    "texte": "ma souris fait des sauts bizarres parfois",
+    "categorie": "materiel_informatique",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Souris remplacée."
+  },
+  {
+    "id": "TCK-1043",
+    "texte": "mon clavier a une touche qui repond mal de temps en temps",
+    "categorie": "materiel_informatique",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Clavier nettoyé, problème résolu."
+  },
+  {
+    "id": "TCK-1044",
+    "texte": "mon pc portable s'eteint tout seul en pleine utilisation",
+    "categorie": "materiel_informatique",
+    "priorite": "haute",
+    "equipe": "SVC-MAT",
+    "resolution": "Diagnostic surchauffe, ventilateur remplacé."
+  },
+  {
+    "id": "TCK-1045",
+    "texte": "mon ecran clignote un peu de temps en temps",
+    "categorie": "materiel_informatique",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Câble vidéo resserré."
+  },
+  {
+    "id": "TCK-1046",
+    "texte": "mon poste redemarre plante et redemarre en boucle",
+    "categorie": "materiel_informatique",
+    "priorite": "haute",
+    "equipe": "SVC-MAT",
+    "resolution": "Disque dur remplacé après diagnostic."
+  },
+  {
+    "id": "TCK-1047",
+    "texte": "un petit bruit bizarre vient de la tour de mon ordinateur",
+    "categorie": "materiel_informatique",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Ventilateur nettoyé et graissé."
+  },
+  {
+    "id": "TCK-1048",
+    "texte": "ecran noir complet impossible de demarrer mon pc pour travailler",
+    "categorie": "materiel_informatique",
+    "priorite": "haute",
+    "equipe": "SVC-MAT",
+    "resolution": "Carte mère remplacée sous garantie."
+  },
+  {
+    "id": "TCK-1049",
+    "texte": "mon casque audio ne fonctionne plus tres bien",
+    "categorie": "materiel_informatique",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Casque remplacé."
+  },
+  {
+    "id": "TCK-1050",
+    "texte": "mon poste plante regulierement sans raison apparente",
+    "categorie": "materiel_informatique",
+    "priorite": "moyenne",
+    "equipe": "SVC-MAT",
+    "resolution": "Mémoire vive défectueuse remplacée."
+  },
+  {
+    "id": "TCK-1051",
+    "texte": "l'application de facturation plante des l'ouverture depuis ce matin",
+    "categorie": "logiciels_applications",
+    "priorite": "haute",
+    "equipe": "SVC-APP",
+    "resolution": "Réinstallation après correctif éditeur."
+  },
+  {
+    "id": "TCK-1052",
+    "texte": "le logiciel de paie affiche une erreur de licence",
+    "categorie": "logiciels_applications",
+    "priorite": "moyenne",
+    "equipe": "SVC-APP",
+    "resolution": "Licence renouvelée."
+  },
+  {
+    "id": "TCK-1053",
+    "texte": "l'application de gestion des stocks se ferme toute seule au demarrage",
+    "categorie": "logiciels_applications",
+    "priorite": "haute",
+    "equipe": "SVC-APP",
+    "resolution": "Correctif logiciel appliqué après mise à jour."
+  },
+  {
+    "id": "TCK-1054",
+    "texte": "toute l'equipe compta n'arrive plus a se connecter au logiciel comptable en pleine cloture",
+    "categorie": "logiciels_applications",
+    "priorite": "critique",
+    "equipe": "SVC-APP",
+    "resolution": "Incident licence serveur résolu en urgence."
+  },
+  {
+    "id": "TCK-1055",
+    "texte": "une petite question sur une fonctionnalite du logiciel crm",
+    "categorie": "logiciels_applications",
+    "priorite": "basse",
+    "equipe": "SVC-APP",
+    "resolution": "Formation complémentaire proposée."
+  },
+  {
+    "id": "TCK-1056",
+    "texte": "le logiciel metier crash a chaque tentative d'export",
+    "categorie": "logiciels_applications",
+    "priorite": "haute",
+    "equipe": "SVC-APP",
+    "resolution": "Bug corrigé par l'éditeur, patch déployé."
+  },
+  {
+    "id": "TCK-1057",
+    "texte": "impossible d'ouvrir mes fichiers depuis la derniere mise a jour du logiciel",
+    "categorie": "logiciels_applications",
+    "priorite": "moyenne",
+    "equipe": "SVC-APP",
+    "resolution": "Compatibilité restaurée après rollback partiel."
+  },
+  {
+    "id": "TCK-1058",
+    "texte": "l'application freeze parfois quand j'ouvre un gros fichier",
+    "categorie": "logiciels_applications",
+    "priorite": "basse",
+    "equipe": "SVC-APP",
+    "resolution": "Optimisation mémoire recommandée."
+  },
+  {
+    "id": "TCK-1059",
+    "texte": "erreur de licence bloquante sur le logiciel de conception",
+    "categorie": "logiciels_applications",
+    "priorite": "haute",
+    "equipe": "SVC-APP",
+    "resolution": "Licence flottante réattribuée."
+  },
+  {
+    "id": "TCK-1060",
+    "texte": "un bug m'empeche de valider mes notes de frais dans l'application",
+    "categorie": "logiciels_applications",
+    "priorite": "moyenne",
+    "equipe": "SVC-APP",
+    "resolution": "Correctif appliqué sur le module concerné."
+  },
+  {
+    "id": "TCK-1061",
+    "texte": "impossible d'imprimer depuis ce matin sur l'imprimante du rez-de-chaussee",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "moyenne",
+    "equipe": "SVC-MAT",
+    "resolution": "File d'attente d'impression purgée."
+  },
+  {
+    "id": "TCK-1062",
+    "texte": "bourrage papier frequent sur l'imprimante du service rh",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Rouleaux d'entraînement nettoyés."
+  },
+  {
+    "id": "TCK-1063",
+    "texte": "le toner de l'imprimante du 2e etage est presque vide",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Cartouche remplacée."
+  },
+  {
+    "id": "TCK-1064",
+    "texte": "le scanner ne fonctionne plus depuis la mise a jour",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "moyenne",
+    "equipe": "SVC-MAT",
+    "resolution": "Pilote scanner réinstallé."
+  },
+  {
+    "id": "TCK-1065",
+    "texte": "l'imprimante imprime des pages toutes blanches parfois",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Tête d'impression nettoyée."
+  },
+  {
+    "id": "TCK-1066",
+    "texte": "impression tres lente depuis quelques jours sur toute l'imprimante partagee",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "moyenne",
+    "equipe": "SVC-MAT",
+    "resolution": "File d'impression réinitialisée."
+  },
+  {
+    "id": "TCK-1067",
+    "texte": "cartouche d'encre a remplacer sur l'imprimante de l'accueil",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Cartouche remplacée."
+  },
+  {
+    "id": "TCK-1068",
+    "texte": "l'imprimante affiche une erreur de bourrage mais il n'y a rien de coince",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "moyenne",
+    "equipe": "SVC-MAT",
+    "resolution": "Capteur de bourrage nettoyé."
+  },
+  {
+    "id": "TCK-1069",
+    "texte": "le scanner numerise des documents flous",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "basse",
+    "equipe": "SVC-MAT",
+    "resolution": "Vitre du scanner nettoyée."
+  },
+  {
+    "id": "TCK-1070",
+    "texte": "impossible d'imprimer en couleur depuis hier",
+    "categorie": "imprimantes_peripheriques",
+    "priorite": "moyenne",
+    "equipe": "SVC-MAT",
+    "resolution": "Cartouches couleur remplacées."
+  },
+  {
+    "id": "TCK-1071",
+    "texte": "j'ai besoin d'acces au partage marketing pour mon nouveau projet",
+    "categorie": "droits_acces",
+    "priorite": "basse",
+    "equipe": "SVC-ACCES",
+    "resolution": "Accès accordé après validation du responsable."
+  },
+  {
+    "id": "TCK-1072",
+    "texte": "il me faudrait un acces administrateur sur le serveur pour une intervention urgente",
+    "categorie": "droits_acces",
+    "priorite": "haute",
+    "equipe": "SVC-ACCES",
+    "resolution": "Demande transmise pour validation hiérarchique."
+  },
+  {
+    "id": "TCK-1073",
+    "texte": "pourriez-vous me donner acces au dossier partage de la direction commerciale",
+    "categorie": "droits_acces",
+    "priorite": "basse",
+    "equipe": "SVC-ACCES",
+    "resolution": "Accès accordé conformément à la demande validée."
+  },
+  {
+    "id": "TCK-1074",
+    "texte": "je n'ai plus acces au logiciel rh depuis mon changement de poste",
+    "categorie": "droits_acces",
+    "priorite": "moyenne",
+    "equipe": "SVC-ACCES",
+    "resolution": "Droits mis à jour suite au changement de service."
+  },
+  {
+    "id": "TCK-1075",
+    "texte": "demande d'acces au vpn pour le teletravail",
+    "categorie": "droits_acces",
+    "priorite": "basse",
+    "equipe": "SVC-ACCES",
+    "resolution": "Accès VPN provisionné."
+  },
+  {
+    "id": "TCK-1076",
+    "texte": "besoin urgent d'un acces administrateur pour corriger un incident en production",
+    "categorie": "droits_acces",
+    "priorite": "haute",
+    "equipe": "SVC-ACCES",
+    "resolution": "Accès temporaire accordé sous supervision."
+  },
+  {
+    "id": "TCK-1077",
+    "texte": "acces au partage logistique pour un stagiaire",
+    "categorie": "droits_acces",
+    "priorite": "basse",
+    "equipe": "SVC-ACCES",
+    "resolution": "Accès temporaire créé pour la durée du stage."
+  },
+  {
+    "id": "TCK-1078",
+    "texte": "mes droits d'acces au dossier qualite ont ete revoques par erreur",
+    "categorie": "droits_acces",
+    "priorite": "moyenne",
+    "equipe": "SVC-ACCES",
+    "resolution": "Droits restaurés après vérification."
+  },
+  {
+    "id": "TCK-1079",
+    "texte": "j'aimerais avoir acces au calendrier partage de mon service",
+    "categorie": "droits_acces",
+    "priorite": "basse",
+    "equipe": "SVC-ACCES",
+    "resolution": "Accès accordé."
+  },
+  {
+    "id": "TCK-1080",
+    "texte": "acces administrateur demande sans justification claire par un prestataire externe",
+    "categorie": "droits_acces",
+    "priorite": "haute",
+    "equipe": "SVC-ACCES",
+    "resolution": "Demande refusée, validation humaine requise."
+  },
+  {
+    "id": "TCK-1081",
+    "texte": "j'ai recu un mail suspect qui demande mon mot de passe en urgence",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Confirmé comme phishing, campagne bloquée."
+  },
+  {
+    "id": "TCK-1082",
+    "texte": "suspicion de piratage, des fenetres bizarres s'ouvrent toutes seules sur mon pc",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Poste isolé, analyse forensique lancée."
+  },
+  {
+    "id": "TCK-1083",
+    "texte": "mail frauduleux imitant la direction demandant un virement urgent",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Signalé et bloqué, sensibilisation envoyée."
+  },
+  {
+    "id": "TCK-1084",
+    "texte": "j'ai clique sur un lien louche dans un courriel suspect",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Poste analysé, mot de passe réinitialisé par précaution."
+  },
+  {
+    "id": "TCK-1085",
+    "texte": "mon antivirus a detecte un malware sur mon poste",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Poste mis en quarantaine, nettoyage effectué."
+  },
+  {
+    "id": "TCK-1086",
+    "texte": "un collegue a recu un email hameconnage demandant les identifiants de tous les employes",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Campagne de phishing confirmée, alerte générale envoyée."
+  },
+  {
+    "id": "TCK-1087",
+    "texte": "mon compte semble compromis, des connexions suspectes apparaissent dans l'historique",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Mot de passe réinitialisé, sessions révoquées."
+  },
+  {
+    "id": "TCK-1088",
+    "texte": "un fichier recu par courriel suspect a ete ouvert par erreur",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Poste isolé du réseau par précaution."
+  },
+  {
+    "id": "TCK-1089",
+    "texte": "message pop-up bizarre demandant de payer pour debloquer mes fichiers",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Suspicion de ransomware, poste déconnecté immédiatement."
+  },
+  {
+    "id": "TCK-1090",
+    "texte": "quelqu'un pretend etre du support informatique et demande mon mot de passe par telephone",
+    "categorie": "cybersecurite",
+    "priorite": "critique",
+    "equipe": "SVC-SEC",
+    "resolution": "Tentative d'ingénierie sociale signalée, aucune information transmise."
+  },
+  {
+    "id": "TCK-1091",
+    "texte": "quand aura lieu la prochaine formation bureautique",
+    "categorie": "autre",
+    "priorite": "basse",
+    "equipe": "SVC-N1",
+    "resolution": "Information transmise au service formation."
+  },
+  {
+    "id": "TCK-1092",
+    "texte": "demande d'information sur le renouvellement du parc informatique",
+    "categorie": "autre",
+    "priorite": "basse",
+    "equipe": "SVC-N1",
+    "resolution": "Redirigé vers le service achats."
+  },
+  {
+    "id": "TCK-1093",
+    "texte": "question generale sur la politique d'utilisation du materiel informatique",
+    "categorie": "autre",
+    "priorite": "basse",
+    "equipe": "SVC-N1",
+    "resolution": "Documentation interne transmise."
+  },
+  {
+    "id": "TCK-1094",
+    "texte": "bonjour j'ai besoin d'aide pour un probleme mais je ne sais pas trop lequel",
+    "categorie": "autre",
+    "priorite": "moyenne",
+    "equipe": "SVC-N1",
+    "resolution": "Demande de précisions envoyée à l'utilisateur."
+  },
+  {
+    "id": "TCK-1095",
+    "texte": "a qui s'adresser pour une demande de materiel supplementaire",
+    "categorie": "autre",
+    "priorite": "basse",
+    "equipe": "SVC-N1",
+    "resolution": "Contact du service achats communiqué."
+  }
+]
