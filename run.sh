@@ -67,6 +67,22 @@ fi
 source .venv/bin/activate
 pip install -q -r requirements.txt
 
+# Si aucun .env n'existe encore (premier lancement), on en génère un par défaut
+# (fournisseur Gemini) sans jeton — l'utilisateur devra le renseigner ensuite via
+# "./run.sh --configurer" ou en éditant le fichier directement.
+if [ ! -f "$ENV_FILE" ]; then
+    cat > "$ENV_FILE" <<EOF
+LLM_PROVIDER=gemini
+LLM_BASE_URL=https://generativelanguage.googleapis.com/v1beta
+LLM_API_KEY=
+LLM_CHAT_MODEL=gemini-flash-latest
+LLM_EMBED_MODEL=text-embedding-004
+EOF
+    chmod 600 "$ENV_FILE"
+    echo "Fichier $ENV_FILE créé avec les valeurs par défaut (Gemini, sans jeton)."
+    echo "Renseignez votre clé API via ./run.sh --configurer ou en éditant $ENV_FILE."
+fi
+
 if [ "$1" = "--configurer" ] || [ "$1" = "--configure" ]; then
     configurer_llm
 fi
